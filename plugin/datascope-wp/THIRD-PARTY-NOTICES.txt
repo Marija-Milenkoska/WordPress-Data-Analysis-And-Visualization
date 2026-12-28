@@ -1710,7 +1710,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-=== papaparse 5.7.0 ===
+=== papaparse 5.7.2 ===
 The MIT License (MIT)
 
 Copyright (c) 2015 Matthew Holt
