@@ -1,0 +1,62 @@
+{
+  "name": "datascope-wp",
+  "version": "0.6.1",
+  "private": true,
+  "type": "module",
+  "license": "GPL-2.0-or-later",
+  "overrides": {
+    "ws": "8.23.1",
+    "isomorphic-git": "1.45.3",
+    "qs": "6.17.1"
+  },
+  "engines": {
+    "node": ">=24.18.0",
+    "npm": ">=11.16.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/i18n-catalog.mjs && tsc --noEmit && vite build",
+    "test": "vitest run",
+    "wp:start": "node scripts/wordpress.mjs",
+    "test:wp": "node scripts/test-wordpress.mjs",
+    "test:e2e": "playwright test",
+    "lint": "eslint frontend scripts tests vite.config.ts playwright.config.ts",
+    "tools:php": "node scripts/php-tools.mjs",
+    "lint:php": "node scripts/php-standards.mjs",
+    "build:benchmark": "vite build --config vite.benchmark.config.ts",
+    "verify:package": "node scripts/verify-package.mjs",
+    "verify:clean": "node scripts/clean-build.mjs",
+    "test:release": "node scripts/test-release.mjs",
+    "package": "node scripts/package.mjs"
+  },
+  "dependencies": {
+    "@wordpress/i18n": "7.1.0",
+    "chart.js": "4.6.1",
+    "papaparse": "5.7.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@babel/eslint-parser": "8.1.5",
+    "@babel/generator": "7.29.17",
+    "@babel/parser": "7.29.17",
+    "@babel/traverse": "7.29.17",
+    "@babel/types": "7.29.17",
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.65.2",
+    "@types/papaparse": "5.5.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "@wp-playground/cli": "3.1.64",
+    "axe-core": "4.14.1",
+    "eslint": "10.16.0",
+    "fflate": "0.8.3",
+    "globals": "17.15.0",
+    "node": "24.18.0",
+    "prettier": "3.9.10",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.0"
+  }
+}

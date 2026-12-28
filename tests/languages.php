@@ -1,0 +1,21 @@
+<?php
+wp_set_current_user(1);
+delete_user_meta(1, 'datascope_language');
+check('language defaults to Macedonian', DataScope\I18n::language() === 'mk');
+check('Macedonian settings translation', __('Save settings', 'datascope-wp') === 'Зачувај поставки');
+update_user_meta(1, 'datascope_language', 'en');
+check('English user preference', DataScope\I18n::language() === 'en');
+check('English frontend message', __('Внеси CSV', 'datascope-wp') === 'Import CSV');
+check('English PHP error', DataScope\Store::error('sample', 'Записот не е достапен.', 404)->get_error_message() === 'Item unavailable.');
+check('other text domains unchanged', __('Внеси CSV', 'unrelated-domain') === 'Внеси CSV');
+check('selector has both choices and nonce', str_contains(DataScope\I18n::selector(), 'name="_wpnonce"') && str_contains(DataScope\I18n::selector(), '>English</option>') && str_contains(DataScope\I18n::selector(), '>Македонски</option>'));
+$languageUser = wp_insert_user(['user_login'=>'language_isolation','user_pass'=>wp_generate_password(),'role'=>'subscriber']);
+wp_set_current_user($languageUser);
+check('language preference is isolated per user', DataScope\I18n::language() === 'mk');
+check('unauthorised user has no language form', DataScope\I18n::selector() === '');
+update_user_meta($languageUser, 'datascope_language', '../invalid');
+check('unsupported stored language safely falls back', DataScope\I18n::language() === 'mk');
+wp_set_current_user(1);
+check('switching users restores English catalog', __('Внеси CSV', 'datascope-wp') === 'Import CSV');
+update_user_meta(1, 'datascope_language', 'mk');
+check('switching back restores Macedonian', __('Внеси CSV', 'datascope-wp') === 'Внеси CSV');

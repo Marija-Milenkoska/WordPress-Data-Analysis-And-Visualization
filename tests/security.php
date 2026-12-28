@@ -1,0 +1,32 @@
+<?php
+// Runs only in the disposable test WordPress, before uninstall tests.
+require_once ABSPATH . 'wp-admin/includes/user.php';
+$victim=wp_insert_user(['user_login'=>'cleanup_owner','user_pass'=>wp_generate_password(),'role'=>'subscriber']);
+$account=new WP_User($victim);$account->add_cap('datascope_use');
+wp_set_current_user($victim);
+$payload=json_decode(wp_json_encode($fixtures->dataset));
+$payload->title='<img src=x onerror=alert(1)> " OR 1=1 --';
+$payload->columns[0]->name='<script>alert(1)</script>';
+$payload->rows[0]->c_id='=HYPERLINK("https://invalid.example","x")';
+$created=ds_request('POST','datasets',$payload);
+check('untrusted strings accepted as inert data',$created->get_status()===201);
+$owned_id=$created->get_data()['id'];
+check('untrusted strings round trip without HTML rendering',ds_request('GET','datasets/'.$owned_id)->get_data()['data']->title===$payload->title);
+$config=json_decode(wp_json_encode($fixtures->dashboard));$config->datasetId=$owned_id;$config->title=$payload->title;
+$owned_dash=ds_request('POST','dashboards',$config)->get_data()['id'];
+update_user_meta($victim,'datascope_deleting',true);
+check('in-flight write cannot recreate deleted owner data',ds_request('POST','datasets',$payload)->get_status()===403);
+delete_user_meta($victim,'datascope_deleting');
+add_option('datascope_write_lock',['time'=>time(),'token'=>'test'], '',false);
+check('active write lock rejects a second writer',ds_request('POST','datasets',$payload)->get_status()===409);
+delete_option('datascope_write_lock');
+check('shortcode never interpolates hostile title',!str_contains(DataScope\Store::shortcode(['id'=>$owned_dash]),'<img'));
+$search=new WP_REST_Request('GET','/datascope/v1/datasets');$search->set_header('X-WP-Nonce',wp_create_nonce('wp_rest'));$search->set_query_params(['search'=>"' OR 1=1 --"]);
+check('SQL search payload remains literal',rest_do_request($search)->get_data()['total']===0);
+$wpdb->insert($wpdb->prefix.'datascope_prototypes',['owner_id'=>$victim,'payload'=>'{}','updated_at'=>current_time('mysql',true)]);
+wp_set_current_user(1);
+$other_before=(int)$wpdb->get_var('SELECT COUNT(*) FROM '.$wpdb->prefix.'datascope_prototypes WHERE owner_id=1');
+check('account deletion succeeds with WordPress reassignment',wp_delete_user($victim,1));
+foreach(['datasets','dashboards','prototypes'] as $kind)check('account deletion removes '.$kind,(int)$wpdb->get_var($wpdb->prepare('SELECT COUNT(*) FROM '.$wpdb->prefix.'datascope_'.$kind.' WHERE owner_id=%d',$victim))===0);
+check('account cleanup preserves other users',(int)$wpdb->get_var('SELECT COUNT(*) FROM '.$wpdb->prefix.'datascope_prototypes WHERE owner_id=1')===$other_before);
+check('deleted account dashboard is unavailable',ds_request('GET','dashboards/'.$owned_dash)->get_status()===404);

@@ -1,0 +1,2032 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Domain: datascope-wp\n"
+
+msgid " (вклучени во Other)"
+msgstr ""
+
+msgid " · Ново име: %1$s"
+msgstr ""
+
+msgid " — детални вредности во табелата подолу"
+msgstr ""
+
+msgid " — копија"
+msgstr ""
+
+msgid "%1$s / %2$s редици · %3$s активни филтри"
+msgstr ""
+
+msgid "%1$s точки: избери означено display reduction до %2$s точки или филтрирај."
+msgstr ""
+
+msgid "(Недостига)"
+msgstr ""
+
+msgid ". Вредностите се во табелата."
+msgstr ""
+
+msgid ". Групите се подредени растечки; датумите хронолошки."
+msgstr ""
+
+msgid "/10 widgets"
+msgstr ""
+
+msgid "0.1 / FOUNDATION"
+msgstr ""
+
+msgid "0.6 / RELEASE CANDIDATE"
+msgstr ""
+
+msgid "AND меѓу филтри · OR меѓу категории · вклучени граници"
+msgstr ""
+
+msgid "AND меѓу филтрите; OR меѓу избраните категории. Интервалите ги вклучуваат двете граници. „Содржи“ не разликува големи и мали букви."
+msgstr ""
+
+msgid "Access action"
+msgstr ""
+
+msgid "Access: enter an existing WordPress user ID. Leave blank to keep access unchanged."
+msgstr ""
+
+msgid "Account is being removed."
+msgstr ""
+
+msgid "Aggregation not supported for this chart."
+msgstr ""
+
+msgid "Aggregation not supported for this widget."
+msgstr ""
+
+msgid "Aggregation required."
+msgstr ""
+
+msgid "Apply language"
+msgstr ""
+
+msgid "Bar requires categorical axis."
+msgstr ""
+
+msgid "Bar бара category/text/date/boolean."
+msgstr ""
+
+msgid "Bar — категории"
+msgstr ""
+
+msgid "Bar: категории и агрегација; line: подреден датум/број; scatter: валидни парови без агрегација; histogram: една бројчена колона. Count не бара бројчена мерка."
+msgstr ""
+
+msgid "Bins require histogram."
+msgstr ""
+
+msgid "Bins бара histogram."
+msgstr ""
+
+msgid "Boolean прифаќа true/false."
+msgstr ""
+
+msgid "Bounds require range."
+msgstr ""
+
+msgid "Build assets missing. Run npm run build and reinstall the plugin ZIP."
+msgstr ""
+
+msgid "CSV"
+msgstr ""
+
+msgid "CSV е поголем од 5 MiB. Избери помала датотека."
+msgstr ""
+
+msgid "CSV не е валиден: "
+msgstr ""
+
+msgid "CSV нема податочни редици. Додај header и најмалку една редица."
+msgstr ""
+
+msgid "Chart not supported for this widget."
+msgstr ""
+
+msgid "Chart required."
+msgstr ""
+
+msgid "Choose an existing non-administrator user."
+msgstr ""
+
+msgid "Column mismatch."
+msgstr ""
+
+msgid "Comma (,)"
+msgstr ""
+
+msgid "Contains requires one string."
+msgstr ""
+
+msgid "Contains бара еден текст."
+msgstr ""
+
+msgid "Could not save. Please retry."
+msgstr ""
+
+msgid "DATASET"
+msgstr ""
+
+msgid "DD/MM/YYYY"
+msgstr ""
+
+msgid "DELETE прифаќа само revision."
+msgstr ""
+
+msgid "Dashboard #"
+msgstr ""
+
+msgid "Dashboard editor"
+msgstr ""
+
+msgid "Dashboard и dataset мора да имаат ист сопственик."
+msgstr ""
+
+msgid "Dashboards"
+msgstr ""
+
+msgid "DataScope"
+msgstr ""
+
+msgid "DataScope /"
+msgstr ""
+
+msgid "DataScope 0.1 supports single-site WordPress only."
+msgstr ""
+
+msgid "DataScope WP"
+msgstr ""
+
+msgid "DataScope WP ·"
+msgstr ""
+
+msgid "DataScope account cleanup failed. Retry before deleting the account."
+msgstr ""
+
+msgid "DataScope requires WordPress 6.8+ and PHP 8.2+."
+msgstr ""
+
+msgid "DataScope requires single-site WordPress 6.8+ and PHP 8.2+."
+msgstr ""
+
+msgid "DataScope table creation failed. Check database permissions."
+msgstr ""
+
+msgid "DataScope: записот не е достапен. Потребна е дозвола."
+msgstr ""
+
+msgid "DataScope: потребна е најава."
+msgstr ""
+
+msgid "Dataset quota (1–200):"
+msgstr ""
+
+msgid "Dataset rows и типови се непроменлива снимка. PUT дозволува само title и revision."
+msgstr ""
+
+msgid "Dataset е зачуван приватно во WordPress."
+msgstr ""
+
+msgid "Dataset е повторно прочитан од WordPress."
+msgstr ""
+
+msgid "Dataset не е вчитан. Повтори."
+msgstr ""
+
+msgid "Dataset не е достапен."
+msgstr ""
+
+msgid "Datasets"
+msgstr ""
+
+msgid "Delete DataScope data when uninstalling the plugin (deactivation retains data)."
+msgstr ""
+
+msgid "Distinct"
+msgstr ""
+
+msgid "Duplicate column IDs."
+msgstr ""
+
+msgid "Duplicate column names."
+msgstr ""
+
+msgid "Duplicate widget IDs."
+msgstr ""
+
+msgid "Expected column, finite sum and count 1–1000."
+msgstr ""
+
+msgid "Forbidden"
+msgstr ""
+
+msgid "Global вредности"
+msgstr ""
+
+msgid "Global до"
+msgstr ""
+
+msgid "Global од"
+msgstr ""
+
+msgid "Global текст"
+msgstr ""
+
+msgid "Global услов"
+msgstr ""
+
+msgid "Global филтри"
+msgstr ""
+
+msgid "Global филтрите се зачувуваат како defaults и важат за сите widgets."
+msgstr ""
+
+msgid "Grant DataScope use"
+msgstr ""
+
+msgid "Header запис 1: потребни се 1–30 непразни имиња на колони."
+msgstr ""
+
+msgid "Histogram — распределба"
+msgstr ""
+
+msgid "Invalid access action."
+msgstr ""
+
+msgid "Invalid columns."
+msgstr ""
+
+msgid "Invalid conversion cell."
+msgstr ""
+
+msgid "Invalid conversion provenance."
+msgstr ""
+
+msgid "Invalid item count."
+msgstr ""
+
+msgid "Invalid quota."
+msgstr ""
+
+msgid "Invalid range."
+msgstr ""
+
+msgid "Invalid string/identifier."
+msgstr ""
+
+msgid "Invalid transformation."
+msgstr ""
+
+msgid "Invalid type."
+msgstr ""
+
+msgid "KPI"
+msgstr ""
+
+msgid "KiB"
+msgstr ""
+
+msgid "Line requires date or number."
+msgstr ""
+
+msgid "Line — датум/број"
+msgstr ""
+
+msgid "MM/DD/YYYY"
+msgstr ""
+
+msgid "Min / max"
+msgstr ""
+
+msgid "Missing група"
+msgstr ""
+
+msgid "Null се исклучува. Пресметките не се заокружуваат; приказот користи до 10 значајни цифри. Sample SD бара најмалку 2 вредности."
+msgstr ""
+
+msgid "Number outside range."
+msgstr ""
+
+msgid "Numeric column required."
+msgstr ""
+
+msgid "Other (останати)"
+msgstr ""
+
+msgid "Other requires Top N."
+msgstr ""
+
+msgid "Other бара Top N."
+msgstr ""
+
+msgid "Other од основните редици"
+msgstr ""
+
+msgid "PNG е подготвен (1600 × 1000)."
+msgstr ""
+
+msgid "PNG не можеше да се создаде."
+msgstr ""
+
+msgid "Pairwise complete · минимум 3 парови · корелација ≠ причинско влијание"
+msgstr ""
+
+msgid "Pearson корелација"
+msgstr ""
+
+msgid "Period requires date line."
+msgstr ""
+
+msgid "Plugin data settings"
+msgstr ""
+
+msgid "Prototype limit: 64 KiB."
+msgstr ""
+
+msgid "REST зачувување е достапно во локалниот WordPress. Отвори DataScope од административното мени."
+msgstr ""
+
+msgid "Request key веќе е употребен за друга содржина."
+msgstr ""
+
+msgid "Required field."
+msgstr ""
+
+msgid "Reset на почетокот на сесијата"
+msgstr ""
+
+msgid "Revoke DataScope use"
+msgstr ""
+
+msgid "SHA-256:"
+msgstr ""
+
+msgid "Save settings"
+msgstr ""
+
+msgid "Save your work before changing language. The page will reload."
+msgstr ""
+
+msgid "Scatter — два броја"
+msgstr ""
+
+msgid "Select two numeric columns."
+msgstr ""
+
+msgid "Semicolon (;)"
+msgstr ""
+
+msgid "Series requires bar/line."
+msgstr ""
+
+msgid "Series бара bar/line."
+msgstr ""
+
+msgid "Shortcode е копиран."
+msgstr ""
+
+msgid "Shortcode сега проверува пристап и прикажува наслов; интерактивниот renderer следува во T21."
+msgstr ""
+
+msgid "Shortcode:"
+msgstr ""
+
+msgid "Storage quota MiB (1–500):"
+msgstr ""
+
+msgid "T01–T05"
+msgstr ""
+
+msgid "T02"
+msgstr ""
+
+msgid "Tab"
+msgstr ""
+
+msgid "Top N (празно = сите до 50)"
+msgstr ""
+
+msgid "Top N/Other require bar."
+msgstr ""
+
+msgid "Top N/Other бара bar."
+msgstr ""
+
+msgid "Trim важи само за text/category."
+msgstr ""
+
+msgid "UTF-8 / BOM · 5 MiB · 10.000"
+msgstr ""
+
+msgid "UTF-8 · CSV ·"
+msgstr ""
+
+msgid "UX преглед · T12"
+msgstr ""
+
+msgid "UX прототип"
+msgstr ""
+
+msgid "UX состојба"
+msgstr ""
+
+msgid "Undo последна промена"
+msgstr ""
+
+msgid "Unknown column."
+msgstr ""
+
+msgid "Unknown field."
+msgstr ""
+
+msgid "Unknown value."
+msgstr ""
+
+msgid "Unsupported interface language."
+msgstr ""
+
+msgid "Unsupported version."
+msgstr ""
+
+msgid "User ID:"
+msgstr ""
+
+msgid "Value does not match type/nullable."
+msgstr ""
+
+msgid "Values must match column type."
+msgstr ""
+
+msgid "Values not supported for this operator."
+msgstr ""
+
+msgid "Values required."
+msgstr ""
+
+msgid "WP"
+msgstr ""
+
+msgid "Widget editor"
+msgstr ""
+
+msgid "WordPress REST прототип"
+msgstr ""
+
+msgid "Worker врати нечитлив резултат. Повтори."
+msgstr ""
+
+msgid "Worker не успеа. Освежи ја страницата и пробај повторно."
+msgstr ""
+
+msgid "Worker прекина. Притисни Повтори."
+msgstr ""
+
+msgid "X / интервал"
+msgstr ""
+
+msgid "X колона"
+msgstr ""
+
+msgid "X: првата колона. Y: вредност по редица. Ова не е групирање; збирот подолу ги опфаќа редиците од активниот избор."
+msgstr ""
+
+msgid "Y колона"
+msgstr ""
+
+msgid "YYYY-MM-DD"
+msgstr ""
+
+msgid "[datascope_dashboard id=\""
+msgstr ""
+
+msgid "c_"
+msgstr ""
+
+msgid "global филтри"
+msgstr ""
+
+msgid "global филтри ·"
+msgstr ""
+
+msgid "n="
+msgstr ""
+
+msgid "null"
+msgstr ""
+
+msgid "page ≥1; per_page 1–50."
+msgstr ""
+
+msgid "r од −1 (црвено) до +1 (сино); N/A = недостапно"
+msgstr ""
+
+msgid "r ја мери линеарната поврзаност, а не секој можен однос."
+msgstr ""
+
+msgid "· Unique (без null):"
+msgstr ""
+
+msgid "· dataset #"
+msgstr ""
+
+msgid "· n ="
+msgstr ""
+
+msgid "· null мерки:"
+msgstr ""
+
+msgid "· revision"
+msgstr ""
+
+msgid "· valid n="
+msgstr ""
+
+msgid "· Валидни бројчени вредности n:"
+msgstr ""
+
+msgid "· Истиот subset се користи за табелата, KPI, групирањето и корелациите."
+msgstr ""
+
+msgid "· категории над Top N:"
+msgstr ""
+
+msgid "· редици="
+msgstr ""
+
+msgid "Агрегација"
+msgstr ""
+
+msgid "Агрегација не е дозволена за овој widget."
+msgstr ""
+
+msgid "Агрегација не е дозволена за овој график."
+msgstr ""
+
+msgid "Агрегација: %1$s; null мерки се исклучуваат, не стануваат нула."
+msgstr ""
+
+msgid "Барањето истече. Исходот е непознат; Повтори го истото зачувување без да го менуваш документот."
+msgstr ""
+
+msgid "Барањето не успеа."
+msgstr ""
+
+msgid "Без серии"
+msgstr ""
+
+msgid "Библиотека"
+msgstr ""
+
+msgid "Бришењето не успеа. Повтори."
+msgstr ""
+
+msgid "Број"
+msgstr ""
+
+msgid "Број bins (1–50)"
+msgstr ""
+
+msgid "Број на сите редици"
+msgstr ""
+
+msgid "Број над дозволениот опсег."
+msgstr ""
+
+msgid "Број редици"
+msgstr ""
+
+msgid "Бројот не одговара на избраните разделувачи."
+msgstr ""
+
+msgid "Бројчена колона"
+msgstr ""
+
+msgid "ВАЛИДНИ ВРЕДНОСТИ"
+msgstr ""
+
+msgid "Валидни n"
+msgstr ""
+
+msgid "Вид"
+msgstr ""
+
+msgid "Вид widget"
+msgstr ""
+
+msgid "Вид на график"
+msgstr ""
+
+msgid "Вклучен интервал"
+msgstr ""
+
+msgid "Вметни го во Shortcode блок на WordPress страница. Само овластен корисник може да ги види податоците."
+msgstr ""
+
+msgid "Внес"
+msgstr ""
+
+msgid "Внес и типови"
+msgstr ""
+
+msgid "Внеси CSV"
+msgstr ""
+
+msgid "Внеси CSV со 1–1000 редици."
+msgstr ""
+
+msgid "Внеси CSV, избери бројчена колона и создај прв график. Сè започнува локално во твојот прелистувач."
+msgstr ""
+
+msgid "Внеси ги двете вклучени граници."
+msgstr ""
+
+msgid "Внеси две граници."
+msgstr ""
+
+msgid "Внеси прв CSV"
+msgstr ""
+
+msgid "Внеси уникатно име (1–200 знаци)."
+msgstr ""
+
+msgid "Во оваа верзија податоците остануваат непроменети. Следните операции се планирани за T12."
+msgstr ""
+
+msgid "Во тек е друга промена. Обиди се повторно."
+msgstr ""
+
+msgid "Врати зачувани филтри"
+msgstr ""
+
+msgid "Вредност"
+msgstr ""
+
+msgid "Вредноста не одговара на типот/nullable."
+msgstr ""
+
+msgid "Вредности (Ctrl/Cmd за повеќе)"
+msgstr ""
+
+msgid "Вредности не се дозволени за овој оператор."
+msgstr ""
+
+msgid "Вчитана е серверската верзија."
+msgstr ""
+
+msgid "Вчитај серверска верзија (отфрли локални промени)"
+msgstr ""
+
+msgid "Вчитување"
+msgstr ""
+
+msgid "Ги потврдувам уникатните имиња"
+msgstr ""
+
+msgid "Година"
+msgstr ""
+
+msgid "Готово"
+msgstr ""
+
+msgid "Граници се дозволени само за range."
+msgstr ""
+
+msgid "График"
+msgstr ""
+
+msgid "График не е дозволен за овој widget."
+msgstr ""
+
+msgid "Графикот не се вчита:"
+msgstr ""
+
+msgid "Грешка"
+msgstr ""
+
+msgid "Група"
+msgstr ""
+
+msgid "Групирај по"
+msgstr ""
+
+msgid "Групирање"
+msgstr ""
+
+msgid "Групирање по датум"
+msgstr ""
+
+msgid "Датотеката не е UTF-8. Зачувај ја како CSV UTF-8 и пробај повторно."
+msgstr ""
+
+msgid "Датотеката не е UTF-8. Извези CSV UTF-8 и повтори."
+msgstr ""
+
+msgid "Датотеката не може да се прочита. Избери ја повторно."
+msgstr ""
+
+msgid "Датотеката не може да се прочита. Провери го CSV форматот и обиди се повторно."
+msgstr ""
+
+msgid "Датотеката останува локална. Save испраќа само колона, збир и број на вредности."
+msgstr ""
+
+msgid "Датум формат %1$s"
+msgstr ""
+
+msgid "Ден"
+msgstr ""
+
+msgid "Децимален"
+msgstr ""
+
+msgid "Децимален %1$s"
+msgstr ""
+
+msgid "Децималниот и илјадарскиот разделувач мора да се различни."
+msgstr ""
+
+msgid "Дизајн-преглед · не менува податоци"
+msgstr ""
+
+msgid "До (вклучено)"
+msgstr ""
+
+msgid "Додај global филтер"
+msgstr ""
+
+msgid "Додај widget"
+msgstr ""
+
+msgid "Додај податоци"
+msgstr ""
+
+msgid "Додај филтер"
+msgstr ""
+
+msgid "Дозволени се најмногу 100 трансформации."
+msgstr ""
+
+msgid "Дозволени се најмногу 20 филтри."
+msgstr ""
+
+msgid "Друг таб ја променил серверската верзија. Твоите промени се задржани локално."
+msgstr ""
+
+msgid "Дуплирани column IDs."
+msgstr ""
+
+msgid "Дуплирани widget IDs."
+msgstr ""
+
+msgid "Дуплирани имиња."
+msgstr ""
+
+msgid "Дуплирани имиња. Предлог:"
+msgstr ""
+
+msgid "Дуплирани колони."
+msgstr ""
+
+msgid "Дуплирај"
+msgstr ""
+
+msgid "Единица"
+msgstr ""
+
+msgid "Единица (по избор)"
+msgstr ""
+
+msgid "Единица KPI"
+msgstr ""
+
+msgid "Единица на график"
+msgstr ""
+
+msgid "Една од вредностите"
+msgstr ""
+
+msgid "Една од категориите"
+msgstr ""
+
+msgid "Една точка по валиден пар; без агрегација."
+msgstr ""
+
+msgid "Еднакви bins: [долна, горна), последниот ја вклучува горната граница."
+msgstr ""
+
+msgid "Едно место за твоите графици и показатели."
+msgstr ""
+
+msgid "Екрани на прототипот"
+msgstr ""
+
+msgid "Експлицитно потврдувам замена на невалидните вредности со null:"
+msgstr ""
+
+msgid "ЗБИР"
+msgstr ""
+
+msgid "За овој екран е потребна валидна бројчена колона."
+msgstr ""
+
+msgid "За постари снимки без евиденција на конверзија, потеклото на null не е познато; тие се бројат како празни."
+msgstr ""
+
+msgid "Задржи најмалку една колона."
+msgstr ""
+
+msgid "Запис"
+msgstr ""
+
+msgid "Запис %1$s: %2$s. Провери наводници и разделувач."
+msgstr ""
+
+msgid "Запис %1$s: очекувани %2$s полиња, добиени %3$s. Провери го разделувачот."
+msgstr ""
+
+msgid "Записот е избришан."
+msgstr ""
+
+msgid "Записот е променет. Прочитај ја новата верзија пред зачувување."
+msgstr ""
+
+msgid "Записот не е достапен."
+msgstr ""
+
+msgid "Започни со табела. Откриј ја приказната во бројките."
+msgstr ""
+
+msgid "Затвори порака"
+msgstr ""
+
+msgid "Зачуван резултат"
+msgstr ""
+
+msgid "Зачувани податоци"
+msgstr ""
+
+msgid "Зачуваниот резултат е прочитан од WordPress."
+msgstr ""
+
+msgid "Зачувано"
+msgstr ""
+
+msgid "Зачувано приватно"
+msgstr ""
+
+msgid "Зачувано приватно."
+msgstr ""
+
+msgid "Зачувај dashboard"
+msgstr ""
+
+msgid "Зачувај dataset во WordPress"
+msgstr ""
+
+msgid "Зачувај како копија"
+msgstr ""
+
+msgid "Зачувај наслов"
+msgstr ""
+
+msgid "Зачувај резултат во WordPress"
+msgstr ""
+
+msgid "Зачувување бара WordPress. Отвори DataScope од WordPress менито."
+msgstr ""
+
+msgid "Зачувувањето не успеа"
+msgstr ""
+
+msgid "Збир"
+msgstr ""
+
+msgid "Збирот е над поддржаниот бројчен опсег."
+msgstr ""
+
+msgid "ИЗБРАНА МЕРКА"
+msgstr ""
+
+msgid "Избери CSV"
+msgstr ""
+
+msgid "Избери CSV датотека"
+msgstr ""
+
+msgid "Избери CSV до 5 MiB."
+msgstr ""
+
+msgid "Избери CSV помал од 64 KiB за овој прототип."
+msgstr ""
+
+msgid "Избери DD/MM/YYYY или MM/DD/YYYY за овој датум."
+msgstr ""
+
+msgid "Избери comma, semicolon или tab."
+msgstr ""
+
+msgid "Избери бројчена колона"
+msgstr ""
+
+msgid "Избери бројчена мерка."
+msgstr ""
+
+msgid "Избери бројчени мерки; ID и години не се избираат автоматски. Секој пар ги користи само редиците со двете валидни вредности (pairwise complete). Потребни се минимум 3 парови."
+msgstr ""
+
+msgid "Избери го прикажаниот shortcode и копирај со Ctrl+C."
+msgstr ""
+
+msgid "Избери датотека"
+msgstr ""
+
+msgid "Избери колона за групирање."
+msgstr ""
+
+msgid "Избери колона и погледни ги вредностите."
+msgstr ""
+
+msgid "Избери мерка"
+msgstr ""
+
+msgid "Избери мерки за да се пресмета матрицата."
+msgstr ""
+
+msgid "Избери најмалку две бројчени колони."
+msgstr ""
+
+msgid "Избери постојни колони."
+msgstr ""
+
+msgid "Избраната колона има празни или невалидни броеви. Во овој прототип тие не се пополнуваат автоматски."
+msgstr ""
+
+msgid "Избриши"
+msgstr ""
+
+msgid "Избриши го зачуваниот запис?"
+msgstr ""
+
+msgid "Извези график (PNG)"
+msgstr ""
+
+msgid "Извези резултати (CSV)"
+msgstr ""
+
+msgid "Извези филтрирани податоци (CSV)"
+msgstr ""
+
+msgid "Изворен CSV преглед — пред конверзија и подготовка"
+msgstr ""
+
+msgid "Изворен редослед"
+msgstr ""
+
+msgid "Изворниот fingerprint не се совпаѓа."
+msgstr ""
+
+msgid "Изворот останува непроменет. Подготовката создава нова снимка при Save. Нема автоматско пополнување или отстранување outliers."
+msgstr ""
+
+msgid "Илјадарски"
+msgstr ""
+
+msgid "Илјадарски %1$s"
+msgstr ""
+
+msgid "Има %1$s категории. Избери експлицитен Top N (до 50) или филтрирај."
+msgstr ""
+
+msgid "Има незачувани промени. Внеси нова датотека и отфрли ги?"
+msgstr ""
+
+msgid "Има незачувани промени. Отвори друг запис и отфрли ги?"
+msgstr ""
+
+msgid "Имињата на колоните мора да бидат уникатни."
+msgstr ""
+
+msgid "Интервал"
+msgstr ""
+
+msgid "Исклучени редици поради missing група:"
+msgstr ""
+
+msgid "Исклучи колони"
+msgstr ""
+
+msgid "Исклучи редици со null"
+msgstr ""
+
+msgid "Исклучи редици со празни вредности"
+msgstr ""
+
+msgid "Исклучи со број"
+msgstr ""
+
+msgid "Испрати валиден JSON object."
+msgstr ""
+
+msgid "Историја на подготовката ("
+msgstr ""
+
+msgid "Историјата се зачувува со dataset; Undo/Reset важат за тековната сесија. Филтрите се ресетираат по подготовка."
+msgstr ""
+
+msgid "Исчисти global филтри"
+msgstr ""
+
+msgid "Исчисти филтри"
+msgstr ""
+
+msgid "КОЛОНИ"
+msgstr ""
+
+msgid "Квалитет на податоците"
+msgstr ""
+
+msgid "Кеш"
+msgstr ""
+
+msgid "Колона"
+msgstr ""
+
+msgid "Колона / стабилен ID"
+msgstr ""
+
+msgid "Колона за global филтер"
+msgstr ""
+
+msgid "Колона за филтер"
+msgstr ""
+
+msgid "Колони (Ctrl/Cmd за повеќе)"
+msgstr ""
+
+msgid "Колони на widget"
+msgstr ""
+
+msgid "Колоните не се совпаѓаат."
+msgstr ""
+
+msgid "Кон внес"
+msgstr ""
+
+msgid "Константна колона"
+msgstr ""
+
+msgid "Копирај shortcode"
+msgstr ""
+
+msgid "Корелација"
+msgstr ""
+
+msgid "Корелација не докажува причинско влијание."
+msgstr ""
+
+msgid "Користи пример"
+msgstr ""
+
+msgid "Линиски · редослед од CSV"
+msgstr ""
+
+msgid "Линиски график бара датум или број."
+msgstr ""
+
+msgid "Локален дизајн-преглед. Отвори го plugin-от во WordPress за приватно зачувување."
+msgstr ""
+
+msgid "Локална снимка · сè уште не е испратена"
+msgstr ""
+
+msgid "Локални податоци. Јасни резултати."
+msgstr ""
+
+msgid "Локално"
+msgstr ""
+
+msgid "М"
+msgstr ""
+
+msgid "Максимален JSON payload: 10 MiB."
+msgstr ""
+
+msgid "Максимум"
+msgstr ""
+
+msgid "Медијана"
+msgstr ""
+
+msgid "Мерка"
+msgstr ""
+
+msgid "Мерка за агрегација"
+msgstr ""
+
+msgid "Мерки за матрицата"
+msgstr ""
+
+msgid "Месец"
+msgstr ""
+
+msgid "Минимум"
+msgstr ""
+
+msgid "Мојата анализа"
+msgstr ""
+
+msgid "Мрежна грешка. Податоците остануваат локални; обиди се повторно."
+msgstr ""
+
+msgid "Над 1000 точки"
+msgstr ""
+
+msgid "Над бројчениот опсег"
+msgstr ""
+
+msgid "Надминат број зачувани записи."
+msgstr ""
+
+msgid "Надминат лимит од 10.000 редици. Подели ја датотеката."
+msgstr ""
+
+msgid "Надмината квота за зачувани податоци."
+msgstr ""
+
+msgid "Назад"
+msgstr ""
+
+msgid "Назад во editor"
+msgstr ""
+
+msgid "Назад кон внес"
+msgstr ""
+
+msgid "Наслов на dashboard"
+msgstr ""
+
+msgid "Наслов на dataset"
+msgstr ""
+
+msgid "Наслов на widget"
+msgstr ""
+
+msgid "Наслов на график"
+msgstr ""
+
+msgid "Насловот е ажуриран со проверка на revision."
+msgstr ""
+
+msgid "Најави се"
+msgstr ""
+
+msgid "Најави се во WordPress."
+msgstr ""
+
+msgid "Најмногу 20 филтри."
+msgstr ""
+
+msgid "Најнови"
+msgstr ""
+
+msgid "Најстари"
+msgstr ""
+
+msgid "Не е зададена"
+msgstr ""
+
+msgid "Невалиден date-only датум. Време/временска зона не се поддржани; задржи text."
+msgstr ""
+
+msgid "Невалиден request key."
+msgstr ""
+
+msgid "Невалиден број елементи."
+msgstr ""
+
+msgid "Невалиден интервал."
+msgstr ""
+
+msgid "Невалиден текст/идентификатор."
+msgstr ""
+
+msgid "Невалиден тип."
+msgstr ""
+
+msgid "Невалидна евиденција на конверзија."
+msgstr ""
+
+msgid "Невалидна трансформација."
+msgstr ""
+
+msgid "Невалидни колони."
+msgstr ""
+
+msgid "Невалидни:"
+msgstr ""
+
+msgid "Невалидно"
+msgstr ""
+
+msgid "Невалидно пребарување."
+msgstr ""
+
+msgid "Невалидно сортирање."
+msgstr ""
+
+msgid "Недоволно парови (минимум 3)"
+msgstr ""
+
+msgid "Недоволно податоци"
+msgstr ""
+
+msgid "Недозволен scope."
+msgstr ""
+
+msgid "Недостига"
+msgstr ""
+
+msgid "Недостига (null)"
+msgstr ""
+
+msgid "Недостига агрегација."
+msgstr ""
+
+msgid "Недостига график."
+msgstr ""
+
+msgid "Недостига поле."
+msgstr ""
+
+msgid "Незачуваната анализа ќе се изгуби. Ова не го брише зачуваниот REST резултат."
+msgstr ""
+
+msgid "Незачувани промени"
+msgstr ""
+
+msgid "Нема"
+msgstr ""
+
+msgid "Нема внесена датотека. Можеш да ја испробаш алатката со пример-податоци."
+msgstr ""
+
+msgid "Нема групи за приказ."
+msgstr ""
+
+msgid "Нема зачувани записи"
+msgstr ""
+
+msgid "Нема избрана колона"
+msgstr ""
+
+msgid "Нема податоци"
+msgstr ""
+
+msgid "Нема податоци за графикот."
+msgstr ""
+
+msgid "Нема податоци за тековните филтри."
+msgstr ""
+
+msgid "Нема редици за избраните филтри."
+msgstr ""
+
+msgid "Нема целосно бројчена колона. Избери броеви со точка како децимален разделувач."
+msgstr ""
+
+msgid "Немаш DataScope пристап. Контактирај администратор."
+msgstr ""
+
+msgid "Неподдржана верзија."
+msgstr ""
+
+msgid "Непозната dataset snapshot revision."
+msgstr ""
+
+msgid "Непозната вредност."
+msgstr ""
+
+msgid "Непозната грешка"
+msgstr ""
+
+msgid "Непознато поле."
+msgstr ""
+
+msgid "Непостоечка колона."
+msgstr ""
+
+msgid "Нов dashboard"
+msgstr ""
+
+msgid "Нов график"
+msgstr ""
+
+msgid "Нов наслов"
+msgstr ""
+
+msgid "Нова анализа"
+msgstr ""
+
+msgid "Ново име"
+msgstr ""
+
+msgid "Нормализираните податоци се над 10 MiB."
+msgstr ""
+
+msgid "Нормална"
+msgstr ""
+
+msgid "ОД ПОДАТОЦИ ДО ПРИКАЗ"
+msgstr ""
+
+msgid "Обработка на податоците…"
+msgstr ""
+
+msgid "Обработката е откажана."
+msgstr ""
+
+msgid "Обработката е откажана. Изворната датотека е непроменета."
+msgstr ""
+
+msgid "Обработката е откажана. Повтори кога си подготвен."
+msgstr ""
+
+msgid "Обработката не успеа. Повтори го внесот."
+msgstr ""
+
+msgid "Обработка…"
+msgstr ""
+
+msgid "Ова е UX viewer во plugin-от со пример-филтер. Shortcode и целосниот систем за филтри се планирани за T21 и T13."
+msgstr ""
+
+msgid "Ова е трајно. Dataset што го користи dashboard не може да се избрише."
+msgstr ""
+
+msgid "Овие runtime филтри не ги менуваат зачуваните defaults."
+msgstr ""
+
+msgid "Од (вклучено)"
+msgstr ""
+
+msgid "Од CSV до точни податоци"
+msgstr ""
+
+msgid "Од WordPress базата"
+msgstr ""
+
+msgid "Означено display reduction"
+msgstr ""
+
+msgid "Означено display reduction:"
+msgstr ""
+
+msgid "Опаѓачки (null последни)"
+msgstr ""
+
+msgid "Операција"
+msgstr ""
+
+msgid "Операцијата би ги отстранила сите редици. Нема промена."
+msgstr ""
+
+msgid "Опис на dashboard"
+msgstr ""
+
+msgid "Опис на widget"
+msgstr ""
+
+msgid "Описна статистика и KPI"
+msgstr ""
+
+msgid "Оригинални текстуални вредности; typed прегледот е во табелата подолу. Редниот број е позиција во изворот, не во филтрираниот резултат."
+msgstr ""
+
+msgid "Освежи"
+msgstr ""
+
+msgid "Отвори"
+msgstr ""
+
+msgid "Отвори пример: продажба"
+msgstr ""
+
+msgid "Откажи"
+msgstr ""
+
+msgid "Откажи widget"
+msgstr ""
+
+msgid "Откажи анализа"
+msgstr ""
+
+msgid "Откажи обработка"
+msgstr ""
+
+msgid "Откажи отстранување"
+msgstr ""
+
+msgid "Откажи подготовка"
+msgstr ""
+
+msgid "Откажи пресметка"
+msgstr ""
+
+msgid "Откажи промена"
+msgstr ""
+
+msgid "Отстрани"
+msgstr ""
+
+msgid "Отстрани global филтер %1$s"
+msgstr ""
+
+msgid "Отстрани го widget-от од оваа конфигурација? Dataset останува зачуван."
+msgstr ""
+
+msgid "Отстрани празни места во текст"
+msgstr ""
+
+msgid "Отстрани филтер %1$s"
+msgstr ""
+
+msgid "Отстрани целосни дупликати"
+msgstr ""
+
+msgid "Отстрани ја локалната датотека?"
+msgstr ""
+
+msgid "Отфрли го незачуваниот dashboard и отвори прототип?"
+msgstr ""
+
+msgid "ПРВА АНАЛИЗА"
+msgstr ""
+
+msgid "Период"
+msgstr ""
+
+msgid "Период бара date line."
+msgstr ""
+
+msgid "Планирано"
+msgstr ""
+
+msgid "По име"
+msgstr ""
+
+msgid "Побарај филтер/одлука"
+msgstr ""
+
+msgid "Повеќе од 10 серии. Филтрирај или избери друга series колона."
+msgstr ""
+
+msgid "Повлечи CSV или избери датотека"
+msgstr ""
+
+msgid "Повлечи ја CSV-датотеката тука"
+msgstr ""
+
+msgid "Поврзано со WordPress"
+msgstr ""
+
+msgid "Повтори"
+msgstr ""
+
+msgid "Повтори анализа"
+msgstr ""
+
+msgid "Повтори вчитување"
+msgstr ""
+
+msgid "Повторното читање ќе ги отфрли незачуваните dashboard промени. Продолжи?"
+msgstr ""
+
+msgid "Податоци"
+msgstr ""
+
+msgid "Податоци во оваа сесија"
+msgstr ""
+
+msgid "Податоците и типовите се непроменлива снимка. Подготовката подолу се зачувува како нов dataset."
+msgstr ""
+
+msgid "Податоците се испраќаат само по Зачувај."
+msgstr ""
+
+msgid "Подготви ги податоците со јасни, обратливи чекори."
+msgstr ""
+
+msgid "Подготовка"
+msgstr ""
+
+msgid "Подготовка без скриени промени"
+msgstr ""
+
+msgid "Подготовка во Worker…"
+msgstr ""
+
+msgid "Подготовка со потврда"
+msgstr ""
+
+msgid "Подготовката е локална. Save ќе создаде нов dataset."
+msgstr ""
+
+msgid "Половина ред"
+msgstr ""
+
+msgid "Помести widget %1$s нагоре"
+msgstr ""
+
+msgid "Помести widget %1$s надолу"
+msgstr ""
+
+msgid "Последно изменети"
+msgstr ""
+
+msgid "Поставки на график"
+msgstr ""
+
+msgid "Потврда на подготовка"
+msgstr ""
+
+msgid "Потврди бришење"
+msgstr ""
+
+msgid "Потврди ги предложените уникатни имиња."
+msgstr ""
+
+msgid "Потврди имиња и типови"
+msgstr ""
+
+msgid "Потврди отстранување widget"
+msgstr ""
+
+msgid "Потврди промена"
+msgstr ""
+
+msgid "Потврди тип за секоја колона."
+msgstr ""
+
+msgid "Потврди типови и продолжи"
+msgstr ""
+
+msgid "Потребен е JavaScript за интерактивниот приказ."
+msgstr ""
+
+msgid "Потребен е dataset за проверка на референци."
+msgstr ""
+
+msgid "Потребен е datasetId."
+msgstr ""
+
+msgid "Потребен е конечен број; Infinity/NaN не се дозволени."
+msgstr ""
+
+msgid "Потребна е активна WordPress сесија и дозвола за овој dashboard."
+msgstr ""
+
+msgid "Потребна е бројчена колона."
+msgstr ""
+
+msgid "Потребна е проверка"
+msgstr ""
+
+msgid "Потребни се 1–30 уникатни, непразни имиња на колони."
+msgstr ""
+
+msgid "Потребни се вредности од типот на колоната."
+msgstr ""
+
+msgid "Празна"
+msgstr ""
+
+msgid "Празна вредност"
+msgstr ""
+
+msgid "Празни:"
+msgstr ""
+
+msgid "Празните клетки стануваат null; нулата останува број. Двосмислени датуми остануваат text додека не избереш формат."
+msgstr ""
+
+msgid "Празно"
+msgstr ""
+
+msgid "Празно = изворна празна вредност; невалидно = конвертирано во null со потврда. Нула и false се валидни. Distinct не вклучува null."
+msgstr ""
+
+msgid "Празно место"
+msgstr ""
+
+msgid "Прво внеси податоци"
+msgstr ""
+
+msgid "Прво отстрани ги зависните dashboards."
+msgstr ""
+
+msgid "Пребарај по име"
+msgstr ""
+
+msgid "Преглед"
+msgstr ""
+
+msgid "Преглед без уредување"
+msgstr ""
+
+msgid "Преглед на dashboard"
+msgstr ""
+
+msgid "Преглед на dataset"
+msgstr ""
+
+msgid "Преглед на контролната табла без алатки за уредување."
+msgstr ""
+
+msgid "Преглед на податоци"
+msgstr ""
+
+msgid "Преглед на првите 10 редици — збирот ги опфаќа сите редици во активниот избор"
+msgstr ""
+
+msgid "Преглед пред додавање"
+msgstr ""
+
+msgid "Прегледај dashboard"
+msgstr ""
+
+msgid "Прегледај widget"
+msgstr ""
+
+msgid "Прегледај промена"
+msgstr ""
+
+msgid "Пред:"
+msgstr ""
+
+msgid "Преименувај колона"
+msgstr ""
+
+msgid "Премногу bins за бројчената прецизност; намали bins."
+msgstr ""
+
+msgid "Претходна"
+msgstr ""
+
+msgid "Претходна страница од резултатите"
+msgstr ""
+
+msgid "Претходна страница од табелата"
+msgstr ""
+
+msgid "Приватен преглед. Филтрите важат само за оваа инстанца и не ја менуваат зачуваната конфигурација."
+msgstr ""
+
+msgid "Приватна библиотека"
+msgstr ""
+
+msgid "Приватни снимки со потврдени типови. Оригиналниот CSV останува на твојот уред."
+msgstr ""
+
+msgid "Прикажани се првите 10 грешки; бројот погоре ги опфаќа сите."
+msgstr ""
+
+msgid "Прикажи посебна група"
+msgstr ""
+
+msgid "Прикажи табела на вредности"
+msgstr ""
+
+msgid "Приказ"
+msgstr ""
+
+msgid "Приказ: %1$s/%2$s"
+msgstr ""
+
+msgid "Прикачи CSV или отвори го примерот за да започнеш."
+msgstr ""
+
+msgid "Примени widget"
+msgstr ""
+
+msgid "Пример со semicolon"
+msgstr ""
+
+msgid "Пример-филтер по првата колона"
+msgstr ""
+
+msgid "Примери"
+msgstr ""
+
+msgid "Провери ги означените полиња."
+msgstr ""
+
+msgid "Провери конверзија"
+msgstr ""
+
+msgid "Провери што содржат податоците пред да продолжиш."
+msgstr ""
+
+msgid "Провери ја сесијата и обиди се повторно."
+msgstr ""
+
+msgid "Проверка"
+msgstr ""
+
+msgid "Продолжи"
+msgstr ""
+
+msgid "Продолжи без промени"
+msgstr ""
+
+msgid "Промената не успеа. Повтори."
+msgstr ""
+
+msgid "Променети вредности или исклучени полиња:"
+msgstr ""
+
+msgid "Промени ги типовите за да ги поправиш грешките или потврди го резултатот."
+msgstr ""
+
+msgid "Промени датотека"
+msgstr ""
+
+msgid "Промени наслов"
+msgstr ""
+
+msgid "Просек"
+msgstr ""
+
+msgid "Прототип T01–T05"
+msgstr ""
+
+msgid "Прототип T01–T05 · одделни демонстрациски податоци"
+msgstr ""
+
+msgid "Прототипот поддржува CSV до 64 KiB. Избери помала датотека."
+msgstr ""
+
+msgid "Прочитај зачуван резултат"
+msgstr ""
+
+msgid "Прочитај повторно"
+msgstr ""
+
+msgid "Прочитај повторно со избраниот разделувач"
+msgstr ""
+
+msgid "РАБОТЕН ПРОСТОР"
+msgstr ""
+
+msgid "РЕДИЦИ"
+msgstr ""
+
+msgid "Работен простор"
+msgstr ""
+
+msgid "Работен прототип"
+msgstr ""
+
+msgid "Работи: CSV → Web Worker → збир → график → REST резултат. Подготовката, целосното зачувување dashboard и viewer се UX-прегледи за следните тикети."
+msgstr ""
+
+msgid "Разделувач"
+msgstr ""
+
+msgid "Ред"
+msgstr ""
+
+msgid "Редици"
+msgstr ""
+
+msgid "Редици:"
+msgstr ""
+
+msgid "Резултат од конверзија"
+msgstr ""
+
+msgid "Резултатот е зачуван во WordPress."
+msgstr ""
+
+msgid "Релативна големина (апсолутна)"
+msgstr ""
+
+msgid "Сè уште нема зачуван резултат."
+msgstr ""
+
+msgid "Сè уште нема податоци"
+msgstr ""
+
+msgid "СТАТУС НА ПОДАТОЦИ"
+msgstr ""
+
+msgid "Самостоен UX преглед"
+msgstr ""
+
+msgid "Самостоен проект"
+msgstr ""
+
+msgid "Се вчитува dashboard editor…"
+msgstr ""
+
+msgid "Се вчитува приватната библиотека…"
+msgstr ""
+
+msgid "Се вчитува приватниот dashboard…"
+msgstr ""
+
+msgid "Се вчитува прототипот…"
+msgstr ""
+
+msgid "Се зачувуваат само избраната колона, збирот и бројот на вредности. Целосен dashboard Save следува во T20."
+msgstr ""
+
+msgid "Се зачувува…"
+msgstr ""
+
+msgid "Се пресметува при првата подготовка."
+msgstr ""
+
+msgid "Се пресметува…"
+msgstr ""
+
+msgid "Серија"
+msgstr ""
+
+msgid "Серија (опционално)"
+msgstr ""
+
+msgid "Сесијата е истечена. Освежи ја страницата."
+msgstr ""
+
+msgid "Сесијата истече. Најави се повторно во WordPress со истиот корисник во друг таб, па повтори Зачувај тука. Локалните промени се задржани."
+msgstr ""
+
+msgid "Сите редици"
+msgstr ""
+
+msgid "Следна"
+msgstr ""
+
+msgid "Следна страница од резултатите"
+msgstr ""
+
+msgid "Следна страница од табелата"
+msgstr ""
+
+msgid "Следна →"
+msgstr ""
+
+msgid "Содржи"
+msgstr ""
+
+msgid "Создај dashboard"
+msgstr ""
+
+msgid "Сортирај приказ"
+msgstr ""
+
+msgid "Сортирање"
+msgstr ""
+
+msgid "Стандардна девијација (n−1)"
+msgstr ""
+
+msgid "Столбест"
+msgstr ""
+
+msgid "Страница"
+msgstr ""
+
+msgid "Суровите редици не се испраќаат"
+msgstr ""
+
+msgid "Табела"
+msgstr ""
+
+msgid "Табела на резултати ("
+msgstr ""
+
+msgid "Табела со хоризонтално скролање"
+msgstr ""
+
+msgid "Твоите datasets"
+msgstr ""
+
+msgid "Твоите податоци,"
+msgstr ""
+
+msgid "Твојата анализа започнува со една датотека."
+msgstr ""
+
+msgid "Текст"
+msgstr ""
+
+msgid "Тип"
+msgstr ""
+
+msgid "Тип %1$s"
+msgstr ""
+
+msgid "Тип график"
+msgstr ""
+
+msgid "Типови по колона · примерите се изворни вредности"
+msgstr ""
+
+msgid "Типовите се потврдени. Податоците сè уште се локални."
+msgstr ""
+
+msgid "Уреди"
+msgstr ""
+
+msgid "Уреди widget"
+msgstr ""
+
+msgid "Уреди график"
+msgstr ""
+
+msgid "Услов"
+msgstr ""
+
+msgid "Филтри и преглед"
+msgstr ""
+
+msgid "Филтри и пресметки"
+msgstr ""
+
+msgid "Формат"
+msgstr ""
+
+msgid "Цел ред"
+msgstr ""
+
+msgid "Ширина"
+msgstr ""
+
+msgid "во појасна слика."
+msgstr ""
+
+msgid "до 64 KiB / 1.000 редици во прототипот"
+msgstr ""
+
+msgid "единица не е зададена"
+msgstr ""
+
+msgid "записи"
+msgstr ""
+
+msgid "колони"
+msgstr ""
+
+msgid "колони ·"
+msgstr ""
+
+msgid "колони → По:"
+msgstr ""
+
+msgid "колони."
+msgstr ""
+
+msgid "невалидно → null"
+msgstr ""
+
+msgid "од"
+msgstr ""
+
+msgid "по редица"
+msgstr ""
+
+msgid "повторени редици (по првото појавување). Профилот го опфаќа целиот dataset, пред филтри."
+msgstr ""
+
+msgid "редици"
+msgstr ""
+
+msgid "редици /"
+msgstr ""
+
+msgid "редици ·"
+msgstr ""
+
+msgid "редици — графикот, табелата и KPI го користат истиот избор."
+msgstr ""
+
+msgid "точки. Табелата и статистиките ги користат сите резултати."
+msgstr ""
+
+msgid "филтри"
+msgstr ""
+
+msgid "филтрирани редици · исклучени X/Y:"
+msgstr ""
+
+msgid "← Претходна"
+msgstr ""
+
+msgid "← Приватни datasets"
+msgstr ""

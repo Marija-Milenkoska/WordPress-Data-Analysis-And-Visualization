@@ -1,0 +1,6 @@
+node_modules
+.local
+tmp
+dist
+plugin/datascope-wp/build
+package-lock.json

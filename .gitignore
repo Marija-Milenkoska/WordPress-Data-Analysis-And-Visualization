@@ -1,0 +1,9 @@
+node_modules/
+plugin/datascope-wp/build/
+dist/
+.local/
+tmp/
+test-results/
+playwright-report/
+.env
+*.log

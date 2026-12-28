@@ -1,0 +1,51 @@
+.ds-dashboard .ds-widget-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.ds-dashboard .ds-widget {
+  grid-column: 1/-1;
+  min-width: 0;
+}
+.ds-dashboard .ds-widget.ds-half {
+  grid-column: auto;
+}
+.ds-dashboard .ds-canvas {
+  position: relative;
+  height: 340px;
+  min-width: 0;
+  max-width: 100%;
+}
+.ds-dashboard .ds-controls textarea {
+  width: 350px;
+  max-width: 100%;
+  min-height: 70px;
+}
+.ds-dashboard .actions {
+  flex-wrap: wrap;
+}
+.ds-dashboard fieldset {
+  border: 1px solid #dfe5e7;
+  min-width: 0;
+}
+.ds-dashboard .ds-warning {
+  padding: 10px;
+  background: #fff3d4;
+  color: #61470b;
+}
+.ds-dashboard .ds-widget-editor {
+  border: 2px solid #24756a;
+}
+.ds-dashboard .ds-widget h3,
+.ds-dashboard .ds-chart p {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .ds-dashboard .ds-widget-grid {
+    grid-template-columns: 1fr;
+  }
+  .ds-dashboard .ds-widget.ds-half {
+    grid-column: 1/-1;
+  }
+}

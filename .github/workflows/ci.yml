@@ -1,0 +1,45 @@
+name: DataScope checks and release candidate
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.18.0"
+          cache: npm
+      - run: npm install --global npm@11.16.0
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      - run: npm run lint
+      - run: npm run tools:php
+      - run: npm run lint:php
+      - run: npm test
+      - run: npm run build
+      - run: npm run package
+      - run: npm run verify:package
+      - run: npm run test:wp
+      - run: npm run test:release
+      - run: npm run build:benchmark
+      - run: npx playwright install --with-deps chromium firefox
+      - run: npm run test:e2e
+      - run: node scripts/report-performance.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: validation-results
+          path: test-results/
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: datascope-plugin
+          path: dist/datascope-wp-*
+          retention-days: 14
